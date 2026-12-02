@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>了解你 · 女性饮食方案采集</title>
+<style>
+:root{
+  --sand:#F4F0E9; --sand-2:#F7F3EC; --sand-3:#EFE9DF;
+  --card:#FFFDF8; --ink:#2B2523; --ink-2:#5A5148; --muted:#8C8177;
+  --line:#E7DFD3; --line-2:#DED4C6;
+  --plum:#4A3040; --plum-2:#5E3D50; --plum-soft:#EDE4EB;
+  --clay:#B5543A; --peach:#F6DCD4; --lav:#E4DCEF; --sage:#DCE9DC; --oat:#F1E3CE;
+  --cream:#EFE3D2;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","Noto Serif SC","SimSun",serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(1100px 720px at 10% -12%, rgba(255,253,246,.80) 0%, rgba(255,253,246,0) 58%),
+    radial-gradient(900px 680px at 104% 106%, rgba(112,82,62,.095) 0%, rgba(112,82,62,0) 62%),
+    var(--sand);
+  background-attachment:fixed;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:9997;pointer-events:none;
+  opacity:.08;background-repeat:repeat;background-size:420px 420px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.013' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='420' height='420' filter='url(%23m)' opacity='0.62'/%3E%3C/svg%3E");
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:9998;pointer-events:none;
+  opacity:.12;background-repeat:repeat;background-size:180px 180px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)' opacity='0.55'/%3E%3C/svg%3E");
+}
+@media (min-width:768px){ body{font-size:18px} }
+
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 132px}
+
+/* 顶栏 */
+.top{position:sticky;top:0;z-index:30;background:rgba(244,240,233,.9);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hd{max-width:720px;margin:0 auto;padding:16px 20px 10px;
+  display:flex;align-items:baseline;justify-content:space-between}
+.brand{font-size:12px;letter-spacing:.3em;color:var(--muted)}
+.step{font-size:12px;letter-spacing:.12em;color:var(--muted);font-variant-numeric:tabular-nums}
+.step b{color:var(--plum);font-weight:600}
+
+/* 屏幕 */
+.screen{display:none}
+.screen.on{display:block;animation:rise .32s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* 主卡 */
+.hero{position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#523549 0%,var(--plum) 62%,#3E2836 100%);
+  border-radius:24px;padding:26px 22px 22px;margin:18px 0 20px;color:#F6EFE4;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10), 0 18px 40px -24px rgba(74,48,64,.55)}
+.rings{position:absolute;right:-46px;top:-58px;width:230px;height:230px;border-radius:50%;
+  background:radial-gradient(circle,
+    transparent 0 28.6%, rgba(255,255,255,.13) 28.8% 29.2%, transparent 29.4% 43%,
+    rgba(255,255,255,.10) 43.2% 43.6%, transparent 43.8% 57.5%,
+    rgba(255,255,255,.07) 57.7% 58.1%, transparent 58.3% 72%,
+    rgba(255,255,255,.05) 72.2% 72.6%, transparent 72.8%);
+  pointer-events:none}
+.rings::after{content:"";position:absolute;left:38px;bottom:44px;width:9px;height:9px;
+  border-radius:50%;background:rgba(239,227,210,.85)}
+.rings::before{content:"";position:absolute;right:96px;bottom:12px;width:6px;height:6px;
+  border-radius:50%;background:rgba(239,227,210,.45)}
+.hero .kicker{position:relative;font-size:11px;letter-spacing:.3em;
+  color:rgba(246,239,228,.62);margin:0 0 12px}
+.hero h1{position:relative;font-family:var(--serif);font-weight:500;
+  font-size:30px;line-height:1.32;letter-spacing:.02em;margin:0 0 10px;color:#FBF6EC}
+@media (min-width:768px){ .hero h1{font-size:34px} }
+.hero p.body{position:relative;font-size:14px;line-height:1.75;margin:0 0 20px;
+  color:rgba(246,239,228,.74);max-width:27em}
+.segbar{position:relative;display:flex;gap:5px}
+.segbar i{flex:1;height:3px;border-radius:2px;background:rgba(246,239,228,.2)}
+.segbar i.on{background:var(--cream)}
+.sample{position:relative;font-size:10.5px;letter-spacing:.18em;
+  color:rgba(246,239,228,.42);margin:14px 0 0}
+
+/* 卡片 */
+.card{background:var(--card);border:1px solid rgba(74,48,64,.07);border-radius:18px;
+  padding:20px 18px 4px;margin:0 0 14px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9), 0 1px 2px rgba(74,48,64,.04)}
+.card-hd{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.chip-ico{flex:none;width:38px;height:38px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center}
+.chip-ico.peach{background:var(--peach)}
+.chip-ico.lav{background:var(--lav)}
+.chip-ico.sage{background:var(--sage)}
+.chip-ico.oat{background:var(--oat)}
+.chip-ico svg{width:19px;height:19px;stroke:var(--plum);fill:none;
+  stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card-hd .t{min-width:0}
+.card-hd h2{font-size:16.5px;font-weight:600;margin:0;letter-spacing:.01em}
+.card-hd small{display:block;font-size:11px;letter-spacing:.16em;color:var(--muted);margin-top:1px}
+.note{font-size:14px;color:var(--muted);margin:-4px 0 16px;line-height:1.7}
+.tip{font-size:13px;color:var(--muted);margin:-4px 0 18px}
+.hint{font-size:13px;color:var(--muted);margin:-2px 0 10px;line-height:1.65}
+
+/* 字段 */
+.fld{margin:0 0 20px}
+.fld > label{display:block;font-size:12px;letter-spacing:.14em;color:var(--muted);margin:0 0 8px}
+.req{color:var(--clay)}
+input[type=text],input[type=date],input[type=time],textarea{
+  width:100%;padding:14px 15px;font-size:17px;font-family:inherit;color:var(--ink);
+  background:var(--sand-2);border:1px solid transparent;border-radius:13px;
+  transition:background .2s,border-color .2s,box-shadow .2s}
+textarea{min-height:96px;resize:vertical;line-height:1.7}
+input::placeholder,textarea::placeholder{color:#B9AEA1}
+input:focus,textarea:focus{outline:none;background:#fff;border-color:rgba(74,48,64,.35);
+  box-shadow:0 0 0 4px rgba(74,48,64,.07)}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:0 0 20px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:0 0 20px}
+.row3 .fld,.row2 .fld{margin:0}
+.row3 input{text-align:center;padding:13px 8px}
+.calc{font-size:13px;color:var(--muted);margin:-8px 0 18px}
+.calc b{color:var(--plum);font-weight:600}
+
+/* 单选卡 */
+.opts{display:grid;gap:9px;margin:0 0 18px}
+.opt{position:relative;display:flex;gap:12px;align-items:flex-start;
+  padding:15px;min-height:56px;cursor:pointer;background:var(--sand-2);
+  border:1px solid transparent;border-radius:15px;
+  transition:background .2s,border-color .2s,box-shadow .2s}
+.opt input{position:absolute;opacity:0;width:0;height:0;pointer-events:none}
+.opt .dot{flex:none;width:18px;height:18px;border-radius:50%;
+  border:1.5px solid #C9BCAC;margin-top:4px;position:relative;background:#fff;
+  transition:border-color .2s}
+.opt .dot::after{content:"";position:absolute;inset:4px;border-radius:50%;
+  background:var(--plum);transform:scale(0);transition:transform .2s cubic-bezier(.34,1.4,.64,1)}
+.opt input:checked ~ .dot{border-color:var(--plum)}
+.opt input:checked ~ .dot::after{transform:scale(1)}
+.opt .txt b{display:block;font-size:16.5px;font-weight:500;line-height:1.5}
+.opt .txt small{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.6}
+.opt:has(input:checked){background:var(--plum-soft);border-color:rgba(74,48,64,.26);
+  box-shadow:0 6px 18px -12px rgba(74,48,64,.34)}
+.opt:has(input:checked) .txt b{color:var(--plum)}
+.opt:has(input:checked) .txt small{color:#6B5A62}
+/* 老浏览器兜底：JS 打 is-on 标记 */
+.opt.is-on{background:var(--plum-soft);border-color:rgba(74,48,64,.26);
+  box-shadow:0 6px 18px -12px rgba(74,48,64,.34)}
+.opt.is-on .txt b{color:var(--plum)}
+.opt.is-on .txt small{color:#6B5A62}
+
+/* 胶囊 */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;width:0;height:0}
+.chip span{display:inline-block;padding:10px 16px;min-height:44px;line-height:1.5;
+  font-size:14.5px;color:var(--ink-2);background:var(--sand-2);
+  border:1px solid transparent;border-radius:999px;transition:all .18s}
+.chip input:checked ~ span{background:var(--plum-soft);border-color:rgba(74,48,64,.34);
+  color:var(--plum);font-weight:500}
+
+/* 折叠 */
+details.adv{border:1px solid var(--line);border-radius:14px;background:var(--sand-2);
+  padding:0 14px;margin:0 0 20px}
+details.adv > summary{cursor:pointer;list-style:none;padding:14px 0;font-size:14px;
+  color:var(--plum);display:flex;justify-content:space-between;align-items:center}
+details.adv > summary::-webkit-details-marker{display:none}
+details.adv > summary::after{content:"展开";font-size:12px;color:var(--muted)}
+details.adv[open] > summary::after{content:"收起"}
+details.adv > div{padding-bottom:6px}
+
+/* 上传 */
+.upload{display:block;border:1.5px dashed var(--line-2);border-radius:16px;
+  background:var(--sand-2);padding:22px 16px;text-align:center;cursor:pointer;
+  transition:border-color .2s,background .2s;margin:0 0 12px}
+.upload:active{background:#fff}
+.upload input{display:none}
+.upload .u-ico{font-size:22px;line-height:1;color:var(--plum);opacity:.7;margin-bottom:8px}
+.upload .u-main{font-size:14.5px;color:var(--ink-2);font-weight:500}
+.upload .u-sub{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.6}
+.thumbs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.thumb{position:relative;width:76px;height:76px;border-radius:12px;overflow:hidden;
+  border:1px solid var(--line);background:#fff}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .x{position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;
+  background:rgba(43,37,35,.72);color:#fff;font-size:12px;line-height:20px;text-align:center;
+  cursor:pointer;border:none;padding:0}
+
+/* 滑杆 */
+.range{width:100%;margin:6px 0 4px;accent-color:var(--plum)}
+.rlabel{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);
+  margin:0 0 20px}
+
+/* 底栏 */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;
+  background:rgba(244,240,233,.92);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border-top:1px solid var(--line);
+  padding:12px 20px calc(12px + env(safe-area-inset-bottom))}
+.bar-in{max-width:720px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.btn{appearance:none;border:none;cursor:pointer;font-family:inherit;border-radius:14px;
+  transition:transform .12s,opacity .18s}
+.btn:active{transform:scale(.986)}
+.btn.ghost{flex:0 0 auto;background:transparent;color:var(--muted);
+  font-size:14px;letter-spacing:.06em;padding:16px;font-weight:400}
+.btn.primary{flex:1;min-height:54px;padding:16px 20px;background:var(--plum);
+  color:#F7F0E5;font-size:15.5px;font-weight:600;letter-spacing:.12em;
+  box-shadow:0 12px 26px -16px rgba(74,48,64,.85)}
+.btn[disabled]{opacity:.45}
+
+/* 校验 */
+.err{display:none;font-size:12.5px;color:var(--clay);margin:6px 0 0}
+.err.on{display:block}
+.fld.invalid input,.fld.invalid textarea{border-color:rgba(181,84,58,.55);
+  background:#FDF4F0;box-shadow:0 0 0 4px rgba(181,84,58,.08)}
+.opts.invalid .opt{border-color:rgba(181,84,58,.3)}
+.fld.invalid .opt{border-color:rgba(181,84,58,.32);background:#FDF4F0}
+
+/* 完成页 */
+.done-hero{text-align:center;padding:22px 0 4px}
+.done-hero .ok{width:58px;height:58px;border-radius:50%;background:var(--plum-soft);
+  margin:0 auto 16px;display:flex;align-items:center;justify-content:center;
+  font-size:24px;color:var(--plum)}
+.readout .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;
+  border-bottom:1px dashed #E9E0D4;font-size:14.5px}
+.readout .row:last-child{border-bottom:none}
+.readout .k{color:var(--muted);flex:none}
+.readout .v{text-align:right;font-weight:500;color:var(--ink)}
+.warn{background:#FAEFE9;border:1px solid #EEDBCF;border-radius:14px;padding:14px 15px;
+  font-size:13.5px;line-height:1.7;color:#7A4F3C;margin:0 0 14px}
+.warn b{color:#8B4A32}
+.btn-row{display:flex;gap:10px;margin:12px 0 0}
+.btn-row .btn{flex:1;min-height:50px;font-size:14.5px;letter-spacing:.06em}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.list{margin:0 0 18px;padding-left:20px}
+.list li{font-size:14.5px;color:var(--ink-2);line-height:1.8;margin:0 0 8px}
+.list li b{color:var(--ink);font-weight:600}
+.closing{font-size:13.5px;color:var(--muted);text-align:center;margin:6px 0 0}
+.subfield{display:none;margin-top:11px}
+.subfield.on{display:block}
+
+/* ---------- 欢迎封面 ---------- */
+.welcome{
+  position:relative;overflow:hidden;border-radius:26px;
+  background:linear-gradient(165deg,#553849 0%,#4A3040 55%,#3B2634 100%);
+  color:#F6EFE4;padding:26px 22px 22px;margin:14px 0 24px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10), 0 26px 54px -32px rgba(74,48,64,.65);
+}
+.welcome .rings{right:-70px;top:-78px;width:220px;height:220px}
+.w-kicker{position:relative;font-size:11px;letter-spacing:.32em;
+  color:rgba(246,239,228,.62);margin:0 0 14px}
+.w-title{position:relative;font-family:var(--serif);font-weight:500;
+  font-size:26px;line-height:1.42;letter-spacing:.03em;margin:0 0 12px;color:#FBF6EC}
+@media (min-width:768px){ .w-title{font-size:29px} }
+.w-lead{position:relative;font-size:13.5px;line-height:1.8;margin:0 0 20px;
+  color:rgba(246,239,228,.72)}
+.w-name{position:relative;margin:0 0 18px}
+.w-name > label{display:block;font-size:11px;letter-spacing:.22em;
+  color:rgba(246,239,228,.55);margin:0 0 12px;font-weight:400}
+.w-input{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;
+  border-bottom:1px solid rgba(246,239,228,.26);transition:border-color .2s}
+.w-input:focus-within{border-bottom-color:rgba(246,239,228,.62)}
+.w-input > span{flex:none;font-size:14px;color:rgba(246,239,228,.55)}
+.w-input input{flex:1;min-width:0;background:transparent;border:none;outline:none;
+  box-shadow:none;padding:0;color:#FBF6EC;font-family:var(--serif);
+  font-size:19px;letter-spacing:.05em;border-radius:0}
+.w-input input::placeholder{color:rgba(246,239,228,.28);font-size:17px}
+.w-name.invalid .w-input{border-bottom-color:#DE9C86}
+.w-name .err{display:none;font-size:12.5px;color:#EBB9A6;margin:9px 0 0}
+.w-name .err.on{display:block}
+.w-meta{position:relative;display:flex;align-items:center;gap:10px;margin:0;
+  font-size:11.5px;letter-spacing:.08em;color:rgba(246,239,228,.45)}
+.w-meta i{width:3px;height:3px;border-radius:50%;background:rgba(246,239,228,.28)}
+
+.w-body{padding:0 2px}
+.w-sec{margin:0 0 36px}
+.w-eyebrow{display:flex;align-items:center;gap:11px;font-size:11px;
+  letter-spacing:.3em;color:var(--plum);opacity:.8;margin:0 0 18px}
+.w-eyebrow span{display:block;width:26px;height:1px;background:var(--plum);opacity:.45}
+.w-list{list-style:none;margin:0;padding:0}
+.w-list li{display:flex;gap:14px;padding:14px 0;
+  border-bottom:1px solid rgba(74,48,64,.09)}
+.w-list li:first-child{border-top:1px solid rgba(74,48,64,.09)}
+.w-list b{flex:none;width:24px;font-family:var(--serif);font-weight:500;font-size:12px;
+  letter-spacing:.08em;color:var(--plum);opacity:.5;padding-top:3px}
+.w-list strong{display:block;font-size:15.5px;font-weight:600;color:var(--ink);letter-spacing:.01em}
+.w-list em{display:block;font-style:normal;font-size:13.5px;line-height:1.65;
+  color:var(--muted);margin-top:3px}
+.w-notes{list-style:none;margin:0;padding:0}
+.w-notes li{position:relative;font-size:14px;line-height:1.85;color:var(--ink-2);
+  padding-left:17px;margin:0 0 9px}
+.w-notes li::before{content:"";position:absolute;left:0;top:.78em;width:5px;height:5px;
+  border-radius:50%;background:var(--clay);opacity:.5}
+.w-gets{list-style:none;margin:0;padding:0}
+.w-gets li{position:relative;font-size:14.5px;line-height:1.75;color:var(--ink-2);
+  padding-left:17px;margin:0 0 13px}
+.w-gets li::before{content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:2px;
+  border-radius:2px;background:linear-gradient(180deg,var(--plum),rgba(74,48,64,.12))}
+.w-closing{font-size:13.5px;color:var(--muted);text-align:center;margin:2px 0 6px;
+  letter-spacing:.02em}
+
+/* BMI 评价 */
+.bst{font-weight:600;margin-left:3px}
+.bst-ok{color:#5C7A5E}
+.bst-low{color:#6B7A86}
+.bst-high{color:var(--clay)}
+.bnote{display:block;font-size:12px;color:var(--muted);margin-top:5px;letter-spacing:.02em}
+
+/* 化验选择 */
+.gname{display:block;font-size:13px;color:var(--ink-2);margin:0 0 7px;font-weight:500}
+.gname em{font-style:normal;color:var(--muted);font-size:11.5px;margin-left:7px;font-weight:400}
+.fld .gname{margin-bottom:7px}
+.grow{margin:0 0 13px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;
+  background:var(--sand-2);padding:3px;border-radius:12px}
+.seg label{position:relative;cursor:pointer;display:block}
+.seg input{position:absolute;opacity:0;width:0;height:0}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:38px;
+  font-size:12.5px;color:var(--ink-2);border-radius:9px;transition:all .16s;text-align:center}
+.seg input:checked ~ span{background:#fff;color:var(--plum);font-weight:600;
+  box-shadow:0 1px 3px rgba(74,48,64,.16)}
+
+.note.lead-note{font-size:16px;line-height:1.8;color:var(--ink-2);letter-spacing:.01em;
+  margin:-2px 0 18px}
+@media (min-width:768px){ .note.lead-note{font-size:17px} }
+
+.hint b{color:var(--ink-2);font-weight:600}
+
+.steps{margin:0 0 18px;padding-left:22px}
+.steps li{font-size:14.5px;color:var(--ink-2);line-height:1.9;margin:0 0 3px}
+.linkbtn{background:none;border:none;padding:0;font:inherit;color:var(--plum);
+  text-decoration:underline;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="hd">
+    <span class="brand">了解你</span>
+    <span class="step" id="stepLabel"><b>开始</b></span>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="screen on" data-step="0">
+<section class="welcome">
+  <div class="rings"></div>
+  <p class="w-kicker">欢迎你</p>
+  <h1 class="w-title">女性饮食方案<br>信息采集表</h1>
+  <p class="w-lead">这份表用于收集制定饮食方案所需的身体数据、营养状况与日常习惯，共七个部分，约需五分钟。</p>
+
+  <div class="w-name" data-field="nickname">
+    <label for="nickname">先告诉我，怎么称呼你</label>
+    <div class="w-input">
+      <span>我是</span>
+      <input id="nickname" name="nickname" type="text" placeholder="可以填昵称" autocomplete="nickname">
+    </div>
+  </div>
+
+  <p class="w-meta"><span>约 5 分钟</span><i></i><span>随时可以停下</span><i></i><span>已填内容会保留</span></p>
+</section>
+
+<div class="w-body">
+
+  <div class="w-sec">
+    <p class="w-eyebrow"><span></span>这份表会问什么</p>
+    <ol class="w-list">
+      <li><b>01</b><div><strong>基本情况</strong><em>年龄、身高、体重、日常活动量与主要目标</em></div></li>
+      <li><b>02</b><div><strong>身体成分</strong><em>体脂率、骨骼肌量、腰围等检测数据</em></div></li>
+      <li><b>03</b><div><strong>营养状况</strong><em>常见营养素缺乏的相关表现与近期化验</em></div></li>
+      <li><b>04</b><div><strong>月经周期</strong><em>周期规律性、经期情况与当前生理阶段</em></div></li>
+      <li><b>05</b><div><strong>日常状态</strong><em>睡眠、精力、压力、运动与饮品习惯</em></div></li>
+      <li><b>06</b><div><strong>饮食习惯</strong><em>用餐场景、忌口、过敏与食物偏好</em></div></li>
+      <li><b>07</b><div><strong>健康安全</strong><em>确诊疾病、用药与手术史</em></div></li>
+    </ol>
+  </div>
+
+  <div class="w-sec">
+    <p class="w-eyebrow"><span></span>填写时请注意</p>
+    <ul class="w-notes">
+      <li>标 <span class="req">*</span> 为必填项，其余可以跳过。</li>
+      <li>没有体成分或化验报告时，跳过对应题目即可。</li>
+      <li>不确定的项目请选择“不确定”或留空，不建议估算。</li>
+      <li>中途退出后，已填写的内容会保留。</li>
+    </ul>
+  </div>
+
+  <div class="w-sec">
+    <p class="w-eyebrow"><span></span>最后你会拿到</p>
+    <ul class="w-gets">
+      <li>依据你的身体数据计算的每日能量与蛋白质、碳水、脂肪目标</li>
+      <li>一套符合你用餐场景的 7 天饮食安排与等量替换清单</li>
+      <li>结合月经周期阶段给出的能量与营养分配建议</li>
+      <li>可直接使用的采购清单，以及外食、外卖的选择建议</li>
+      <li>如遇需要医学处理的情况，明确告知并建议就医</li>
+    </ul>
+  </div>
+
+  <p class="w-closing" id="wClosing">准备好之后，点下面的按钮开始。</p>
+</div>
+</section>
+
+<section class="screen" data-step="1"><section class="hero"><div class="rings"></div><p class="kicker">第一部分 · 共六个部分</p><h1>基本情况</h1><p class="body">以下几项用于计算你的能量与营养需求，也是方案里所有数字的起点。</p><div class="segbar"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.9-3.6 3.8-5.6 7.2-5.6s6.3 2 7.2 5.6"/></svg></span><span class="t"><h2>基础数据</h2><small>01 / 03</small></span></div><div class="row3"><div class="fld" data-field="age"><label for="age">年龄</label><input id="age" name="age" type="text" placeholder="28" inputmode="numeric"></div><div class="fld" data-field="height"><label for="height">身高 cm</label><input id="height" name="height" type="text" placeholder="163" inputmode="decimal"></div><div class="fld" data-field="weight"><label for="weight">体重 kg</label><input id="weight" name="weight" type="text" placeholder="56.5" inputmode="decimal"></div></div><p class="calc" id="bmiOut"></p></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico lav"><svg viewBox="0 0 24 24"><path d="M3 13h3.2l2.1-5.4 3.4 9.8 2.3-6.1 1.6 1.7H21"/></svg></span><span class="t"><h2>日常活动量</h2><small>02 / 03</small></span></div><p class="note">请按大多数日子的情况选择，该选项用于估算每日总能量消耗。</p><div class="fld" data-field="activity"><div class="opts"><label class="opt"><input type="radio" name="activity" value="久坐为主"><span class="dot"></span><span class="txt"><b>久坐为主</b><small>办公室、居家办公；每日步行约 4000 步以内</small></span></label><label class="opt"><input type="radio" name="activity" value="轻度活动"><span class="dot"></span><span class="txt"><b>轻度活动</b><small>教师、护士、店员；每日约 4000–8000 步</small></span></label><label class="opt"><input type="radio" name="activity" value="中度活动"><span class="dot"></span><span class="txt"><b>中度活动</b><small>经常站立或来回走动；每日约 8000–12000 步</small></span></label><label class="opt"><input type="radio" name="activity" value="高强度或体力劳动"><span class="dot"></span><span class="txt"><b>高强度或体力劳动</b><small>建筑、物流、教练等；每日 12000 步以上</small></span></label><label class="opt"><input type="radio" name="activity" value="轮班或作息不固定"><span class="dot"></span><span class="txt"><b>轮班或作息不固定</b><small>夜班、倒班、经常跨时区出差</small></span></label></div></div><p class="tip">如无法确定，请选择“久坐为主”。</p></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico sage"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="4.4"/></svg></span><span class="t"><h2>主要目标</h2><small>03 / 03</small></span></div><p class="note">请选择当前最重要的一项，目标决定能量赤字的设置与营养素配比。</p><div class="fld" data-field="goal"><div class="chips"><label class="chip"><input type="radio" name="goal" value="减脂瘦身"><span>减脂瘦身</span></label><label class="chip"><input type="radio" name="goal" value="增肌塑形"><span>增肌塑形</span></label><label class="chip"><input type="radio" name="goal" value="改善精力与睡眠"><span>改善精力与睡眠</span></label><label class="chip"><input type="radio" name="goal" value="调理经期"><span>调理经期</span></label><label class="chip"><input type="radio" name="goal" value="备孕准备"><span>备孕准备</span></label><label class="chip"><input type="radio" name="goal" value="产后恢复"><span>产后恢复</span></label><label class="chip"><input type="radio" name="goal" value="改善体检指标"><span>改善体检指标</span></label><label class="chip"><input type="radio" name="goal" value="其他"><span>其他</span></label></div><div id="goalOtherWrap" class="subfield"><input type="text" id="goalOther" name="goalOther" placeholder="请写下你的目标，例如：改善睡眠质量、备孕前调理"></div></div></section>
+</section>
+<section class="screen" data-step="2"><section class="hero"><div class="rings"></div><p class="kicker">第二部分 · 共六个部分</p><h1>身体成分</h1><p class="body">请按报告原值填写；报告上没有的项目可以留空。</p><div class="segbar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><path d="M6 4.5h12M6 19.5h12M9.5 4.5v15M14.5 4.5v15"/></svg></span><span class="t"><h2>体成分数据</h2><small>01 / 02</small></span></div><p class="note">如做过 InBody 或医院体成分检测，按报告填写即可。</p><div class="fld" data-field="device"><label>数据来源</label><div class="chips"><label class="chip"><input type="radio" name="device" value="InBody 体测仪"><span>InBody 体测仪</span></label><label class="chip"><input type="radio" name="device" value="健身房体测"><span>健身房体测</span></label><label class="chip"><input type="radio" name="device" value="家用体脂秤"><span>家用体脂秤</span></label><label class="chip"><input type="radio" name="device" value="医院营养科"><span>医院营养科</span></label><label class="chip"><input type="radio" name="device" value="仅测量体重与腰围"><span>仅测量体重与腰围</span></label></div><p class="hint">用于判断数据是否可比。</p></div>
+
+<div class="fld" data-field="bodyImages">
+  <label>上传体成分报告 <span style="letter-spacing:0;color:var(--muted);font-weight:400">（选填）</span></label>
+  <p class="hint">传<b>有体脂率、骨骼肌量、内脏脂肪</b>的那张（InBody 或医院体成分报告），拍整页即可；上传后，下面的数值可以不用重复填。</p>
+  <label class="upload">
+    <input type="file" id="bodyFile" accept="image/*" multiple>
+    <div class="u-ico">＋</div>
+    <div class="u-main">拍照或从相册选择</div>
+    <div class="u-sub">最多 3 张 · 体脂率 / 骨骼肌 / 内脏脂肪</div>
+  </label>
+  <div class="thumbs" id="bodyThumbs"></div>
+</div><div class="row3"><div class="fld" data-field="bodyFat"><label for="bodyFat">体脂率 %</label><input id="bodyFat" name="bodyFat" type="text" placeholder="28.5" inputmode="decimal"></div><div class="fld" data-field="muscle"><label for="muscle">骨骼肌量 kg</label><input id="muscle" name="muscle" type="text" placeholder="21.4" inputmode="decimal"></div><div class="fld" data-field="fatMass"><label for="fatMass">体脂肪量 kg</label><input id="fatMass" name="fatMass" type="text" placeholder="16.2" inputmode="decimal"></div></div><div class="row3"><div class="fld" data-field="visceral"><label for="visceral">内脏脂肪等级</label><input id="visceral" name="visceral" type="text" placeholder="6" inputmode="numeric"></div><div class="fld" data-field="bmr"><label for="bmr">基础代谢 kcal</label><input id="bmr" name="bmr" type="text" placeholder="1280" inputmode="numeric"></div><div class="fld" data-field="bodyWater"><label for="bodyWater">身体水分 %</label><input id="bodyWater" name="bodyWater" type="text" placeholder="52.4" inputmode="decimal"></div></div></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico lav"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 10a6 6 0 0 1-12 0c0-3.8 6-10 6-10z"/></svg></span><span class="t"><h2>围度与测量</h2><small>02 / 02</small></span></div><div class="fld" data-field="waist"><label for="waist">腰围 cm</label><p class="hint">测量位置：肚脐水平，呼气末读数。</p><input id="waist" name="waist" type="text" placeholder="72" inputmode="decimal"></div><div class="fld" data-field="measureDate"><label for="measureDate">测量日期</label><input id="measureDate" name="measureDate" type="date" placeholder=""></div></section>
+
+<section class="card">
+  <div class="card-hd"><span class="chip-ico sage"><svg viewBox="0 0 24 24"><path d="M5 19C5 11.8 10.2 6.6 19 6c0 8.8-5.2 14-12.2 14"/><path d="M5 19c3-3 6.2-5 9.4-6.1"/></svg></span>
+  <span class="t"><h2>其他报告指标</h2><small>选填</small></span></div>
+  <details class="adv"><summary>报告上还有这些，可以一并填写</summary><div>
+    <div class="row2"><div class="fld" data-field="protein"><label for="protein">蛋白质 kg</label><input id="protein" name="protein" type="text" placeholder="9.8" inputmode="decimal"></div><div class="fld" data-field="mineral"><label for="mineral">无机盐 kg</label><input id="mineral" name="mineral" type="text" placeholder="2.7" inputmode="decimal"></div></div>
+    <div class="row2"><div class="fld" data-field="ecw"><label for="ecw">细胞外水分比率</label><input id="ecw" name="ecw" type="text" placeholder="0.380" inputmode="decimal"></div><div class="fld" data-field="bodyAge"><label for="bodyAge">身体年龄</label><input id="bodyAge" name="bodyAge" type="text" placeholder="30" inputmode="numeric"></div></div>
+  </div></details>
+</section>
+</section>
+<section class="screen" data-step="3"><section class="hero"><div class="rings"></div><p class="kicker">第三部分 · 共六个部分</p><h1>营养与月经周期</h1><p class="body">用于评估营养摄入的方向，以及能量与铁的需求。</p><div class="segbar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg></span><span class="t"><h2>营养状况</h2><small>01 / 02</small></span></div><p class="note lead-note">铁、钙、维生素 D、维生素 B12、叶酸、镁的摄入不足在女性中较为常见。请根据近半年的实际情况选择。</p><div class="chips"><label class="chip"><input type="checkbox" name="nutriSigns" value="容易疲劳、乏力"><span>容易疲劳、乏力</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="蹲下起身时眼前发黑"><span>蹲下起身时眼前发黑</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="掉发增多"><span>掉发增多</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="指甲易断或有竖纹"><span>指甲易断或有竖纹</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="手脚冰凉、怕冷"><span>手脚冰凉、怕冷</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="夜间或运动时腿抽筋"><span>夜间或运动时腿抽筋</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="皮肤干燥、脱屑"><span>皮肤干燥、脱屑</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="口腔溃疡反复"><span>口腔溃疡反复</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="注意力难以集中"><span>注意力难以集中</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="经期量大或超过 7 天"><span>经期量大或超过 7 天</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="很少摄入肉类或长期素食"><span>很少摄入肉类或长期素食</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="几乎不接触日照"><span>几乎不接触日照</span></label><label class="chip"><input type="checkbox" name="nutriSigns" value="很少摄入奶制品"><span>很少摄入奶制品</span></label></div><div class="fld" data-field="checkup"><label>最近一次体检</label><p class="hint">没有做过可以跳过。</p><p class="gname">做的时间</p><div class="chips"><label class="chip"><input type="radio" name="checkupTime" value="半年内"><span>半年内</span></label><label class="chip"><input type="radio" name="checkupTime" value="一年内"><span>一年内</span></label><label class="chip"><input type="radio" name="checkupTime" value="两年内"><span>两年内</span></label><label class="chip"><input type="radio" name="checkupTime" value="更久以前"><span>更久以前</span></label><label class="chip"><input type="radio" name="checkupTime" value="没做过"><span>没做过</span></label></div><p class="gname">整体结论</p><div class="chips"><label class="chip"><input type="radio" name="checkupResult" value="全部正常"><span>全部正常</span></label><label class="chip"><input type="radio" name="checkupResult" value="有几项异常"><span>有几项异常</span></label><label class="chip"><input type="radio" name="checkupResult" value="有明显异常"><span>有明显异常</span></label><label class="chip"><input type="radio" name="checkupResult" value="没细看或不清楚"><span>没细看或不清楚</span></label></div></div><div class="fld" data-field="labs"><label>具体指标</label><p class="hint">照化验单上的箭头选：有 ↓ 选“偏低”，有 ↑ 选“偏高”，没有标记选“正常”，没查过选“不清楚”。不需要填数字和单位。</p><div class="grow"><span class="gname">血红蛋白<em>贫血</em></span><div class="seg"><label><input type="radio" name="labHb" value="正常"><span>正常</span></label><label><input type="radio" name="labHb" value="偏低"><span>偏低</span></label><label><input type="radio" name="labHb" value="偏高"><span>偏高</span></label><label><input type="radio" name="labHb" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">铁蛋白<em>铁储备</em></span><div class="seg"><label><input type="radio" name="labFerritin" value="正常"><span>正常</span></label><label><input type="radio" name="labFerritin" value="偏低"><span>偏低</span></label><label><input type="radio" name="labFerritin" value="偏高"><span>偏高</span></label><label><input type="radio" name="labFerritin" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">25-羟维生素 D</span><div class="seg"><label><input type="radio" name="labVitD" value="正常"><span>正常</span></label><label><input type="radio" name="labVitD" value="偏低"><span>偏低</span></label><label><input type="radio" name="labVitD" value="偏高"><span>偏高</span></label><label><input type="radio" name="labVitD" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">维生素 B12</span><div class="seg"><label><input type="radio" name="labB12" value="正常"><span>正常</span></label><label><input type="radio" name="labB12" value="偏低"><span>偏低</span></label><label><input type="radio" name="labB12" value="偏高"><span>偏高</span></label><label><input type="radio" name="labB12" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">叶酸</span><div class="seg"><label><input type="radio" name="labFolate" value="正常"><span>正常</span></label><label><input type="radio" name="labFolate" value="偏低"><span>偏低</span></label><label><input type="radio" name="labFolate" value="偏高"><span>偏高</span></label><label><input type="radio" name="labFolate" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">血钙</span><div class="seg"><label><input type="radio" name="labCalcium" value="正常"><span>正常</span></label><label><input type="radio" name="labCalcium" value="偏低"><span>偏低</span></label><label><input type="radio" name="labCalcium" value="偏高"><span>偏高</span></label><label><input type="radio" name="labCalcium" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">甲状腺功能 TSH</span><div class="seg"><label><input type="radio" name="labTsh" value="正常"><span>正常</span></label><label><input type="radio" name="labTsh" value="偏低"><span>偏低</span></label><label><input type="radio" name="labTsh" value="偏高"><span>偏高</span></label><label><input type="radio" name="labTsh" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">空腹血糖</span><div class="seg"><label><input type="radio" name="labGlucose" value="正常"><span>正常</span></label><label><input type="radio" name="labGlucose" value="偏低"><span>偏低</span></label><label><input type="radio" name="labGlucose" value="偏高"><span>偏高</span></label><label><input type="radio" name="labGlucose" value="不清楚"><span>不清楚</span></label></div></div><div class="grow"><span class="gname">血脂<em>总胆固醇 / 甘油三酯</em></span><div class="seg"><label><input type="radio" name="labLipid" value="正常"><span>正常</span></label><label><input type="radio" name="labLipid" value="偏低"><span>偏低</span></label><label><input type="radio" name="labLipid" value="偏高"><span>偏高</span></label><label><input type="radio" name="labLipid" value="不清楚"><span>不清楚</span></label></div></div><input type="text" id="labOther" name="labOther" placeholder="其他异常项目，例如：尿酸偏高（选填）" style="margin-top:6px"></div><div class="fld" data-field="labImages">
+      <label>上传化验单 <span style="letter-spacing:0;color:var(--muted);font-weight:400">（选填）</span></label>
+      <p class="hint">传<b>血常规、维生素、甲状腺、血糖血脂</b>这类化验单。整页拍全、包含参考范围；可用纸片遮挡姓名与身份证号。</p>
+      <label class="upload">
+        <input type="file" id="labFile" accept="image/*" multiple>
+        <div class="u-ico">＋</div>
+        <div class="u-main">拍照或从相册选择</div>
+        <div class="u-sub">最多 3 张 · 血常规 / 维生素 / 甲状腺 / 血糖血脂</div>
+      </label>
+      <div class="thumbs" id="thumbs"></div>
+    </div><div class="fld" data-field="supplements"><label>目前在服用的补充剂</label><div class="chips"><label class="chip"><input type="checkbox" name="supplements" value="未服用"><span>未服用</span></label><label class="chip"><input type="checkbox" name="supplements" value="铁剂"><span>铁剂</span></label><label class="chip"><input type="checkbox" name="supplements" value="维生素 D"><span>维生素 D</span></label><label class="chip"><input type="checkbox" name="supplements" value="复合维生素"><span>复合维生素</span></label><label class="chip"><input type="checkbox" name="supplements" value="钙片"><span>钙片</span></label><label class="chip"><input type="checkbox" name="supplements" value="蛋白粉"><span>蛋白粉</span></label><label class="chip"><input type="checkbox" name="supplements" value="益生菌"><span>益生菌</span></label><label class="chip"><input type="checkbox" name="supplements" value="中药或调理类产品"><span>中药或调理类产品</span></label></div></div>
+<div class="fld" data-field="nutriNote">
+  <label for="nutriNote">还想补充的营养情况</label>
+  <p class="hint">例如：长期吃素、最近在喝中药、对某种食物不耐受、以前查过某项偏低。</p>
+  <textarea id="nutriNote" name="nutriNote" placeholder="选填，想到什么写什么；没有可以跳过"></textarea>
+</div>
+</section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico lav"><svg viewBox="0 0 24 24"><path d="M20 14.6A8 8 0 0 1 9.4 4 8.5 8.5 0 1 0 20 14.6z"/></svg></span><span class="t"><h2>月经周期</h2><small>02 / 02</small></span></div><p class="note">本部分用于评估能量需求、铁的需求与减脂节奏。</p><div class="fld" data-field="cycleRegular"><label>周期规律性</label><div class="opts"><label class="opt"><input type="radio" name="cycleRegular" value="很规律"><span class="dot"></span><span class="txt"><b>很规律</b><small>前后相差 3 天以内</small></span></label><label class="opt"><input type="radio" name="cycleRegular" value="不太规律"><span class="dot"></span><span class="txt"><b>不太规律</b><small>相差一周以上</small></span></label><label class="opt"><input type="radio" name="cycleRegular" value="已超过 3 个月未行经"><span class="dot"></span><span class="txt"><b>已超过 3 个月未行经</b><small>非怀孕状态下</small></span></label><label class="opt"><input type="radio" name="cycleRegular" value="已绝经或围绝经期"><span class="dot"></span><span class="txt"><b>已绝经或围绝经期</b><small></small></span></label><label class="opt"><input type="radio" name="cycleRegular" value="不确定"><span class="dot"></span><span class="txt"><b>不确定</b><small>没太留意过</small></span></label></div></div><div class="row3"><div class="fld" data-field="cycleLength"><label for="cycleLength">周期长度 天</label><input id="cycleLength" name="cycleLength" type="text" placeholder="28" inputmode="numeric"></div><div class="fld" data-field="periodDays"><label for="periodDays">经期持续 天</label><input id="periodDays" name="periodDays" type="text" placeholder="5" inputmode="numeric"></div><div class="fld" data-field="lastPeriod"><label for="lastPeriod">上次第一天</label><input id="lastPeriod" name="lastPeriod" type="date" placeholder=""></div></div><div class="fld" data-field="flow"><label>经量</label><div class="chips"><label class="chip"><input type="radio" name="flow" value="偏少"><span>偏少</span></label><label class="chip"><input type="radio" name="flow" value="正常"><span>正常</span></label><label class="chip"><input type="radio" name="flow" value="偏多"><span>偏多</span></label><label class="chip"><input type="radio" name="flow" value="不确定"><span>不确定</span></label></div></div><div class="fld" data-field="pain"><label>痛经程度</label><div class="chips"><label class="chip"><input type="radio" name="pain" value="无"><span>无</span></label><label class="chip"><input type="radio" name="pain" value="轻微，可耐受"><span>轻微，可耐受</span></label><label class="chip"><input type="radio" name="pain" value="需服用止痛药"><span>需服用止痛药</span></label><label class="chip"><input type="radio" name="pain" value="影响正常生活"><span>影响正常生活</span></label></div></div><div class="fld" data-field="pms"><label>经前不适</label><div class="chips"><label class="chip"><input type="checkbox" name="pms" value="情绪波动或易怒"><span>情绪波动或易怒</span></label><label class="chip"><input type="checkbox" name="pms" value="乳房胀痛"><span>乳房胀痛</span></label><label class="chip"><input type="checkbox" name="pms" value="水肿或体重上升"><span>水肿或体重上升</span></label><label class="chip"><input type="checkbox" name="pms" value="食欲明显增加"><span>食欲明显增加</span></label><label class="chip"><input type="checkbox" name="pms" value="痤疮加重"><span>痤疮加重</span></label><label class="chip"><input type="checkbox" name="pms" value="头痛"><span>头痛</span></label><label class="chip"><input type="checkbox" name="pms" value="无明显不适"><span>无明显不适</span></label></div></div><div class="fld" data-field="stage"><label>当前生理阶段</label><div class="chips"><label class="chip"><input type="radio" name="stage" value="非孕期"><span>非孕期</span></label><label class="chip"><input type="radio" name="stage" value="备孕中"><span>备孕中</span></label><label class="chip"><input type="radio" name="stage" value="孕期"><span>孕期</span></label><label class="chip"><input type="radio" name="stage" value="哺乳期"><span>哺乳期</span></label><label class="chip"><input type="radio" name="stage" value="产后 6 个月内"><span>产后 6 个月内</span></label></div></div><div class="fld" data-field="hormones"><label>是否使用避孕药或激素类药物</label><div class="chips"><label class="chip"><input type="radio" name="hormones" value="没有"><span>没有</span></label><label class="chip"><input type="radio" name="hormones" value="使用中"><span>使用中</span></label><label class="chip"><input type="radio" name="hormones" value="近期停用"><span>近期停用</span></label></div></div></section>
+</section>
+<section class="screen" data-step="4"><section class="hero"><div class="rings"></div><p class="kicker">第四部分 · 共六个部分</p><h1>日常状态</h1><p class="body">睡眠、精力与身体的信号。睡得怎么样，会直接影响食欲与减脂效率。</p><div class="segbar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico lav"><svg viewBox="0 0 24 24"><path d="M20 14.6A8 8 0 0 1 9.4 4 8.5 8.5 0 1 0 20 14.6z"/></svg></span><span class="t"><h2>睡眠与精力</h2><small>01 / 04</small></span></div><div class="row2"><div class="fld" data-field="sleepTime"><label for="sleepTime">通常几点睡</label><input id="sleepTime" name="sleepTime" type="time" placeholder=""></div><div class="fld" data-field="wakeTime"><label for="wakeTime">通常几点起</label><input id="wakeTime" name="wakeTime" type="time" placeholder=""></div></div><p class="calc" id="sleepOut"></p><div class="fld" data-field="sleepOnset"><label>入睡情况</label><div class="chips"><label class="chip"><input type="radio" name="sleepOnset" value="很快入睡"><span>很快入睡</span></label><label class="chip"><input type="radio" name="sleepOnset" value="需一段时间"><span>需一段时间</span></label><label class="chip"><input type="radio" name="sleepOnset" value="难以入睡"><span>难以入睡</span></label></div></div><div class="fld" data-field="nightWake"><label>夜间是否醒来</label><div class="chips"><label class="chip"><input type="radio" name="nightWake" value="基本不醒"><span>基本不醒</span></label><label class="chip"><input type="radio" name="nightWake" value="偶尔"><span>偶尔</span></label><label class="chip"><input type="radio" name="nightWake" value="经常"><span>经常</span></label></div></div><div class="fld" data-field="morningFeel"><label>晨起状态</label><div class="chips"><label class="chip"><input type="radio" name="morningFeel" value="精力恢复"><span>精力恢复</span></label><label class="chip"><input type="radio" name="morningFeel" value="仍然疲惫"><span>仍然疲惫</span></label></div></div><div class="fld" data-field="energyDip"><label>一天中精力最低的时段</label><div class="chips"><label class="chip"><input type="radio" name="energyDip" value="上午"><span>上午</span></label><label class="chip"><input type="radio" name="energyDip" value="下午"><span>下午</span></label><label class="chip"><input type="radio" name="energyDip" value="傍晚"><span>傍晚</span></label><label class="chip"><input type="radio" name="energyDip" value="晚上"><span>晚上</span></label><label class="chip"><input type="radio" name="energyDip" value="全天都低"><span>全天都低</span></label></div></div></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.3A4 4 0 0 1 12 7a4 4 0 0 1 7 3.7C19 15.4 12 20 12 20z"/></svg></span><span class="t"><h2>身体信号</h2><small>02 / 04</small></span></div><p class="note">很多说不清的不适与饮食有关，可以按实际感受选择。</p><div class="fld" data-field="signals"><label>近 3 个月是否出现以下情况</label><div class="chips"><label class="chip"><input type="checkbox" name="signals" value="便秘"><span>便秘</span></label><label class="chip"><input type="checkbox" name="signals" value="腹胀"><span>腹胀</span></label><label class="chip"><input type="checkbox" name="signals" value="水肿"><span>水肿</span></label><label class="chip"><input type="checkbox" name="signals" value="情绪低落"><span>情绪低落</span></label><label class="chip"><input type="checkbox" name="signals" value="容易焦虑"><span>容易焦虑</span></label><label class="chip"><input type="checkbox" name="signals" value="皮肤状态变差或痤疮加重"><span>皮肤状态变差或痤疮加重</span></label><label class="chip"><input type="checkbox" name="signals" value="运动后恢复缓慢"><span>运动后恢复缓慢</span></label><label class="chip"><input type="checkbox" name="signals" value="容易饥饿"><span>容易饥饿</span></label><label class="chip"><input type="checkbox" name="signals" value="控制不住进食"><span>控制不住进食</span></label><label class="chip"><input type="checkbox" name="signals" value="餐后明显困倦"><span>餐后明显困倦</span></label><label class="chip"><input type="checkbox" name="signals" value="胃胀或反酸"><span>胃胀或反酸</span></label><label class="chip"><input type="checkbox" name="signals" value="以上都没有"><span>以上都没有</span></label></div></div><div class="fld" data-field="bodyNote"><label for="bodyNote">其他需要说明的身体感受</label><p class="hint">可描述具体的时间、场景与感受。</p><textarea id="bodyNote" name="bodyNote" placeholder="例如：下午三四点容易想吃甜食；紧张时出现胃部不适。"></textarea></div></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico sage"><svg viewBox="0 0 24 24"><path d="M3 13h3.2l2.1-5.4 3.4 9.8 2.3-6.1 1.6 1.7H21"/></svg></span><span class="t"><h2>压力与节奏</h2><small>03 / 04</small></span></div><div class="fld" data-field="stress"><label>近期压力水平</label><input class="range" type="range" id="stress" name="stress" min="1" max="5" step="1" value="3"><div class="rlabel"><span>1 压力很小</span><span>5 压力很大</span></div></div><div class="fld" data-field="workload"><label>工作节奏</label><div class="chips"><label class="chip"><input type="radio" name="workload" value="朝九晚五"><span>朝九晚五</span></label><label class="chip"><input type="radio" name="workload" value="经常加班"><span>经常加班</span></label><label class="chip"><input type="radio" name="workload" value="轮班"><span>轮班</span></label><label class="chip"><input type="radio" name="workload" value="自由职业"><span>自由职业</span></label><label class="chip"><input type="radio" name="workload" value="全职带娃"><span>全职带娃</span></label><label class="chip"><input type="radio" name="workload" value="学生"><span>学生</span></label></div></div><div class="fld" data-field="sitHours"><label>每日久坐时长</label><div class="chips"><label class="chip"><input type="radio" name="sitHours" value="4 小时以内"><span>4 小时以内</span></label><label class="chip"><input type="radio" name="sitHours" value="4–6 小时"><span>4–6 小时</span></label><label class="chip"><input type="radio" name="sitHours" value="6–8 小时"><span>6–8 小时</span></label><label class="chip"><input type="radio" name="sitHours" value="8 小时以上"><span>8 小时以上</span></label></div></div><div class="fld" data-field="trainDays"><label>每周运动次数</label><div class="chips"><label class="chip"><input type="radio" name="trainDays" value="基本不运动"><span>基本不运动</span></label><label class="chip"><input type="radio" name="trainDays" value="1–2 次"><span>1–2 次</span></label><label class="chip"><input type="radio" name="trainDays" value="3–4 次"><span>3–4 次</span></label><label class="chip"><input type="radio" name="trainDays" value="5 次以上"><span>5 次以上</span></label></div></div><div class="fld" data-field="trainType"><label>运动类型</label><div class="chips"><label class="chip"><input type="checkbox" name="trainType" value="力量训练"><span>力量训练</span></label><label class="chip"><input type="checkbox" name="trainType" value="有氧"><span>有氧</span></label><label class="chip"><input type="checkbox" name="trainType" value="瑜伽或普拉提"><span>瑜伽或普拉提</span></label><label class="chip"><input type="checkbox" name="trainType" value="HIIT 或跳操"><span>HIIT 或跳操</span></label><label class="chip"><input type="checkbox" name="trainType" value="球类"><span>球类</span></label><label class="chip"><input type="checkbox" name="trainType" value="快走或散步"><span>快走或散步</span></label><label class="chip"><input type="checkbox" name="trainType" value="基本不运动"><span>基本不运动</span></label></div></div><div class="fld" data-field="trainMin"><label for="trainMin">单次时长（分钟）</label><input id="trainMin" name="trainMin" type="text" placeholder="45" inputmode="numeric"></div></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico oat"><svg viewBox="0 0 24 24"><path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8z"/><path d="M16 9h2.2a2.3 2.3 0 0 1 0 4.6H16"/></svg></span><span class="t"><h2>饮品与习惯</h2><small>04 / 04</small></span></div><div class="row2"><div class="fld" data-field="water"><label for="water">每日饮水 ml</label><input id="water" name="water" type="text" placeholder="1200" inputmode="numeric"></div><div class="fld" data-field="coffee"><label for="coffee">咖啡或茶 杯/天</label><input id="coffee" name="coffee" type="text" placeholder="1" inputmode="numeric"></div></div><div class="fld" data-field="sugary"><label>含糖饮料或奶茶</label><div class="chips"><label class="chip"><input type="radio" name="sugary" value="基本不喝"><span>基本不喝</span></label><label class="chip"><input type="radio" name="sugary" value="每周 1–2 次"><span>每周 1–2 次</span></label><label class="chip"><input type="radio" name="sugary" value="每周 3–5 次"><span>每周 3–5 次</span></label><label class="chip"><input type="radio" name="sugary" value="几乎每天"><span>几乎每天</span></label></div></div><div class="fld" data-field="alcohol"><label>饮酒频率</label><div class="chips"><label class="chip"><input type="radio" name="alcohol" value="不饮"><span>不饮</span></label><label class="chip"><input type="radio" name="alcohol" value="偶尔"><span>偶尔</span></label><label class="chip"><input type="radio" name="alcohol" value="每周 1–2 次"><span>每周 1–2 次</span></label><label class="chip"><input type="radio" name="alcohol" value="每周 3 次以上"><span>每周 3 次以上</span></label></div></div><div class="fld" data-field="smoke"><label>吸烟</label><div class="chips"><label class="chip"><input type="radio" name="smoke" value="不吸"><span>不吸</span></label><label class="chip"><input type="radio" name="smoke" value="偶尔"><span>偶尔</span></label><label class="chip"><input type="radio" name="smoke" value="每天"><span>每天</span></label></div></div></section>
+</section>
+<section class="screen" data-step="5"><section class="hero"><div class="rings"></div><p class="kicker">第五部分 · 共六个部分</p><h1>饮食习惯</h1><p class="body">只问会影响方案的内容。忌口与过敏两项请务必填写。</p><div class="segbar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><path d="M4 12h16a8 8 0 0 1-16 0z"/><path d="M9 8c0-1.6 1.6-2 1.6-3.6"/></svg></span><span class="t"><h2>用餐场景</h2><small>01 / 03</small></span></div><div class="fld" data-field="eatingStyle"><label>平时吃饭，主要是哪种情况</label><p class="note" style="margin:-2px 0 12px">请选择最主要的一种。</p><div class="opts"><label class="opt"><input type="radio" name="eatingStyle" value="自己做为主"><span class="dot"></span><span class="txt"><b>自己做为主</b><small>有厨房，能买菜做饭</small></span></label><label class="opt"><input type="radio" name="eatingStyle" value="家人做"><span class="dot"></span><span class="txt"><b>家人做</b><small>家里有人负责做饭</small></span></label><label class="opt"><input type="radio" name="eatingStyle" value="公司食堂"><span class="dot"></span><span class="txt"><b>公司食堂</b><small>工作日主要吃食堂</small></span></label><label class="opt"><input type="radio" name="eatingStyle" value="外卖为主"><span class="dot"></span><span class="txt"><b>外卖为主</b><small>没时间做饭，靠外卖</small></span></label><label class="opt"><input type="radio" name="eatingStyle" value="餐馆与外卖混合"><span class="dot"></span><span class="txt"><b>餐馆与外卖混合</b><small>经常在外面吃</small></span></label></div></div><div class="fld" data-field="outFreq"><label>每周外食或外卖次数</label><div class="chips"><label class="chip"><input type="radio" name="outFreq" value="0–2 次"><span>0–2 次</span></label><label class="chip"><input type="radio" name="outFreq" value="3–5 次"><span>3–5 次</span></label><label class="chip"><input type="radio" name="outFreq" value="6–10 次"><span>6–10 次</span></label><label class="chip"><input type="radio" name="outFreq" value="10 次以上"><span>10 次以上</span></label></div></div><div class="fld" data-field="mealPattern"><label>三餐规律性</label><div class="chips"><label class="chip"><input type="radio" name="mealPattern" value="规律三餐"><span>规律三餐</span></label><label class="chip"><input type="radio" name="mealPattern" value="经常不吃早餐"><span>经常不吃早餐</span></label><label class="chip"><input type="radio" name="mealPattern" value="经常不吃晚餐"><span>经常不吃晚餐</span></label><label class="chip"><input type="radio" name="mealPattern" value="一日两餐"><span>一日两餐</span></label><label class="chip"><input type="radio" name="mealPattern" value="很不规律"><span>很不规律</span></label></div></div></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico lav"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.8c0 5-3 7.6-7 9.2-4-1.6-7-4.2-7-9.2V6l7-3z"/></svg></span><span class="t"><h2>必须避开</h2><small>02 / 03</small></span></div><div class="fld" data-field="avoid"><label for="avoid">忌口 <span class="req">*</span></label><p class="hint">包括宗教或信仰限制、绝对不摄入的食物。</p><input id="avoid" name="avoid" type="text" placeholder="例如：不吃猪肉、不吃内脏；没有请填写「无」"></div><div class="fld" data-field="allergy"><label for="allergy">过敏 <span class="req">*</span></label><p class="hint">包括进食后出现皮疹、口咽瘙痒、腹泻或呼吸不适的食物。</p><input id="allergy" name="allergy" type="text" placeholder="例如：芒果、花生；没有请填写「无」"></div><div class="fld" data-field="dislike"><label>不喜欢的食物</label><p class="hint">仅代表偏好，用于提高方案执行度。</p><div class="chips"><label class="chip"><input type="checkbox" name="dislike" value="内脏"><span>内脏</span></label><label class="chip"><input type="checkbox" name="dislike" value="香菜"><span>香菜</span></label><label class="chip"><input type="checkbox" name="dislike" value="羊肉"><span>羊肉</span></label><label class="chip"><input type="checkbox" name="dislike" value="海鲜"><span>海鲜</span></label><label class="chip"><input type="checkbox" name="dislike" value="牛奶"><span>牛奶</span></label><label class="chip"><input type="checkbox" name="dislike" value="鸡蛋"><span>鸡蛋</span></label><label class="chip"><input type="checkbox" name="dislike" value="豆制品"><span>豆制品</span></label><label class="chip"><input type="checkbox" name="dislike" value="粗粮"><span>粗粮</span></label><label class="chip"><input type="checkbox" name="dislike" value="绿叶蔬菜"><span>绿叶蔬菜</span></label></div></div></section>
+
+<section class="card"><div class="card-hd"><span class="chip-ico sage"><svg viewBox="0 0 24 24"><path d="M5 19C5 11.8 10.2 6.6 19 6c0 8.8-5.2 14-12.2 14"/><path d="M5 19c3-3 6.2-5 9.4-6.1"/></svg></span><span class="t"><h2>饮食习惯</h2><small>03 / 03</small></span></div><div class="fld" data-field="dietType"><label>特殊饮食方式</label><div class="chips"><label class="chip"><input type="radio" name="dietType" value="无"><span>无</span></label><label class="chip"><input type="radio" name="dietType" value="素食"><span>素食</span></label><label class="chip"><input type="radio" name="dietType" value="纯素"><span>纯素</span></label><label class="chip"><input type="radio" name="dietType" value="清真"><span>清真</span></label><label class="chip"><input type="radio" name="dietType" value="轻断食"><span>轻断食</span></label><label class="chip"><input type="radio" name="dietType" value="生酮或低碳"><span>生酮或低碳</span></label></div></div><div class="fld" data-field="binge"><label>是否存在控制不住进食的情况</label><div class="chips"><label class="chip"><input type="radio" name="binge" value="没有"><span>没有</span></label><label class="chip"><input type="radio" name="binge" value="偶尔"><span>偶尔</span></label><label class="chip"><input type="radio" name="binge" value="经常"><span>经常</span></label></div></div><div class="fld" data-field="nightSnack"><label>夜宵频率</label><div class="chips"><label class="chip"><input type="radio" name="nightSnack" value="不吃"><span>不吃</span></label><label class="chip"><input type="radio" name="nightSnack" value="偶尔"><span>偶尔</span></label><label class="chip"><input type="radio" name="nightSnack" value="经常"><span>经常</span></label></div></div><div class="fld" data-field="budget"><label>每日餐费</label><div class="chips"><label class="chip"><input type="radio" name="budget" value="30 元以内"><span>30 元以内</span></label><label class="chip"><input type="radio" name="budget" value="30–60 元"><span>30–60 元</span></label><label class="chip"><input type="radio" name="budget" value="60–100 元"><span>60–100 元</span></label><label class="chip"><input type="radio" name="budget" value="100 元以上"><span>100 元以上</span></label><label class="chip"><input type="radio" name="budget" value="未核算"><span>未核算</span></label></div></div></section>
+</section>
+<section class="screen" data-step="6"><section class="hero"><div class="rings"></div><p class="kicker">第六部分 · 共六个部分</p><h1>健康安全</h1><p class="body">本部分用于确认方案的安全性。如存在以下情况，需要先与你确认，部分情况需由医生参与。</p><div class="segbar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.8c0 5-3 7.6-7 9.2-4-1.6-7-4.2-7-9.2V6l7-3z"/></svg></span><span class="t"><h2>疾病与用药</h2><small>01 / 01</small></span></div><div class="fld" data-field="conditions"><label>是否确诊过以下疾病</label><div class="chips"><label class="chip"><input type="checkbox" name="conditions" value="均无"><span>均无</span></label><label class="chip"><input type="checkbox" name="conditions" value="高血压"><span>高血压</span></label><label class="chip"><input type="checkbox" name="conditions" value="糖尿病或血糖偏高"><span>糖尿病或血糖偏高</span></label><label class="chip"><input type="checkbox" name="conditions" value="甲状腺疾病"><span>甲状腺疾病</span></label><label class="chip"><input type="checkbox" name="conditions" value="多囊卵巢综合征"><span>多囊卵巢综合征</span></label><label class="chip"><input type="checkbox" name="conditions" value="高血脂"><span>高血脂</span></label><label class="chip"><input type="checkbox" name="conditions" value="痛风或尿酸偏高"><span>痛风或尿酸偏高</span></label><label class="chip"><input type="checkbox" name="conditions" value="肾脏疾病"><span>肾脏疾病</span></label><label class="chip"><input type="checkbox" name="conditions" value="肝脏疾病"><span>肝脏疾病</span></label><label class="chip"><input type="checkbox" name="conditions" value="贫血"><span>贫血</span></label><label class="chip"><input type="checkbox" name="conditions" value="胃肠道疾病"><span>胃肠道疾病</span></label><label class="chip"><input type="checkbox" name="conditions" value="进食障碍"><span>进食障碍</span></label><label class="chip"><input type="checkbox" name="conditions" value="其他"><span>其他</span></label></div></div><div class="fld" data-field="medication"><label>目前是否在服药</label><div class="chips"><label class="chip"><input type="radio" name="medication" value="未服药"><span>未服药</span></label><label class="chip"><input type="radio" name="medication" value="服药中"><span>服药中</span></label></div><div id="medWrap" class="subfield"><input type="text" id="medText" name="medText" placeholder="药名与剂量，例如：优甲乐 50μg 每天一次"><p class="hint">包括中药与保健品；信息不完整也可提交。</p></div></div><div class="fld" data-field="surgery"><label>是否做过胃肠道或减重相关手术</label><div class="chips"><label class="chip"><input type="radio" name="surgery" value="没有"><span>没有</span></label><label class="chip"><input type="radio" name="surgery" value="做过"><span>做过</span></label></div><div id="surgWrap" class="subfield"><input type="text" id="surgeryText" name="surgeryText" placeholder="手术名称与大致时间"></div></div><div class="fld" data-field="doctorDiet"><label>医生是否交代过饮食限制</label><div class="chips"><label class="chip"><input type="radio" name="doctorDiet" value="没有"><span>没有</span></label><label class="chip"><input type="radio" name="doctorDiet" value="有"><span>有</span></label></div><div id="docWrap" class="subfield"><input type="text" id="doctorDietText" name="doctorDietText" placeholder="例如：低盐、低钾、限制粗纤维"></div></div><div class="fld" data-field="pregnant"><label>目前是否怀孕或哺乳</label><div class="chips"><label class="chip"><input type="radio" name="pregnant" value="没有"><span>没有</span></label><label class="chip"><input type="radio" name="pregnant" value="怀孕中"><span>怀孕中</span></label><label class="chip"><input type="radio" name="pregnant" value="哺乳中"><span>哺乳中</span></label></div></div></section>
+</section>
+<section class="screen" data-step="7"><section class="hero"><div class="rings"></div><p class="kicker">最后一步</p><h1>联系方式</h1><p class="body">用于把方案发送给你。</p><div class="segbar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></section>
+<section class="card"><div class="card-hd"><span class="chip-ico peach"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.9-3.6 3.8-5.6 7.2-5.6s6.3 2 7.2 5.6"/></svg></span><span class="t"><h2>怎么联系你</h2><small>01 / 01</small></span></div><div class="fld" data-field="contact"><label for="contact">微信号 <span class="req">*</span></label><p class="hint">用于接收方案文件。</p><input id="contact" name="contact" type="text" placeholder="你的微信号"></div><div class="fld" data-field="extraNote"><label for="extraNote">其他需要说明的情况</label><textarea id="extraNote" name="extraNote" placeholder="例如：近期有拍摄或婚礼安排、正在备孕、对饥饿较敏感、仅能在食堂用餐。"></textarea></div></section>
+</section>
+<section class="screen" data-step="8">
+<div class="done-hero">
+  <div class="ok">✓</div>
+  <h1 style="position:static;color:var(--ink);font-size:26px;margin:0 0 6px">已收到你的信息</h1>
+  <p style="font-size:14px;color:var(--muted);margin:0 0 22px">方案将以 PDF 与网页两种格式发送给你。</p>
+</div>
+<section class="card">
+  <div class="card-hd"><span class="chip-ico sage"><svg viewBox="0 0 24 24"><path d="M5 19C5 11.8 10.2 6.6 19 6c0 8.8-5.2 14-12.2 14"/><path d="M5 19c3-3 6.2-5 9.4-6.1"/></svg></span>
+  <span class="t"><h2>这份档案里有什么</h2><small>复核用</small></span></div>
+  <div class="readout" id="readout"></div>
+</section>
+<section class="card">
+  <div class="card-hd"><span class="chip-ico oat"><svg viewBox="0 0 24 24"><path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8z"/><path d="M16 9h2.2a2.3 2.3 0 0 1 0 4.6H16"/></svg></span>
+  <span class="t"><h2>最后一步：把数据发给我</h2><small>十秒</small></span></div>
+  <ol class="steps">
+    <li>点下面的「复制数据」</li>
+    <li>回到微信聊天窗口，长按输入框粘贴</li>
+    <li>发送</li>
+  </ol>
+  <button class="btn primary" type="button" id="copyBtn" style="width:100%">复制数据</button>
+  <p class="hint" id="copyState" style="text-align:center;margin:12px 0 18px"></p>
+  <details class="adv">
+    <summary>复制没反应？点这里手动复制</summary>
+    <div>
+      <textarea id="rawOut" readonly style="min-height:190px;font-size:13px;line-height:1.7"></textarea>
+      <p class="hint">长按上面的文字，全选后复制，再粘贴发给我。</p>
+    </div>
+  </details>
+  <p class="hint" style="margin:0 0 16px">用电脑打开时，也可以 <button type="button" id="downloadBtn" class="linkbtn">下载 JSON 文件</button>。</p>
+</section>
+</section>
+</main>
+
+<div class="bar" id="bar">
+  <div class="bar-in">
+    <button class="btn ghost" type="button" id="prevBtn">上一步</button>
+    <button class="btn primary" type="button" id="nextBtn">开始填写</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var VERSION = "intake-female-v1.0";
+  var TOTAL = 6;
+  var LAB_LABELS = { hb: "血红蛋白", ferritin: "铁蛋白", vitD: "25-羟维生素D",
+                     b12: "维生素B12", folate: "叶酸", calcium: "血钙",
+                     tsh: "甲状腺功能", glucose: "空腹血糖", lipid: "血脂" };
+  function labAbnormal(d) {
+    var out = [];
+    Object.keys(LAB_LABELS).forEach(function (k) {
+      var v = d.nutrition.labs[k];
+      if (v && v !== "正常" && v !== "不清楚") out.push(LAB_LABELS[k] + " " + v);
+    });
+    return out;
+  }
+  var cur = 0;
+  var screens = [].slice.call(document.querySelectorAll(".screen"));
+  var lastData = null;
+
+  function $(id) { return document.getElementById(id); }
+
+  function show(n) {
+    cur = n;
+    screens.forEach(function (s) {
+      s.classList.toggle("on", Number(s.dataset.step) === n);
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    var label = $("stepLabel");
+    if (n === 0) label.innerHTML = "<b>开始</b>";
+    else if (n >= 1 && n <= TOTAL) label.innerHTML = "<b>0" + n + "</b> / 0" + TOTAL;
+    else if (n === 7) label.innerHTML = "<b>最后</b>";
+    else label.innerHTML = "<b>完成</b>";
+    $("bar").style.display = n === 8 ? "none" : "";
+    $("prevBtn").style.display = (n === 0 || n === 8) ? "none" : "";
+    var b = $("nextBtn");
+    if (n === 0) b.textContent = "开始填写";
+    else if (n === 7) b.textContent = "提交";
+    else if (n === 8) b.textContent = "";
+    else b.textContent = "下一步";
+  }
+
+  /* ---------- 取值 ---------- */
+  function checked(name) {
+    return [].slice.call(document.querySelectorAll('input[name="' + name + '"]:checked')).map(function (e) { return e.value; });
+  }
+  function one(name) {
+    var e = document.querySelector('input[name="' + name + '"]:checked');
+    return e ? e.value : "";
+  }
+  function v(el) { return el ? String(el.value || "").trim() : ""; }
+  function val(id) {
+    var e = $(id);
+    if (!e) e = document.querySelector('[name="' + id + '"]');
+    return v(e);
+  }
+
+  var CHECKBOXES = ["nutriSigns","supplements","pms","signals","trainType","dislike","conditions"];
+  var RADIOS = ["activity","goal","device","cycleRegular","flow","pain","stage","hormones",
+                "sleepOnset","nightWake","morningFeel","energyDip","workload","sitHours",
+                "trainDays","sugary","alcohol","smoke","eatingStyle","outFreq","mealPattern",
+                "dietType","binge","nightSnack","budget","medication","surgery","doctorDiet","pregnant"];
+
+  function collect() {
+    var d = {
+      schemaVersion: VERSION,
+      submittedAt: new Date().toISOString(),
+      basic: {
+        nickname: val("nickname"), age: val("age"), height: val("height"),
+        weight: val("weight"), activity: one("activity"), goal: one("goal"), goalOther: val("goalOther")
+      },
+      body: {
+        device: one("device"), bodyFat: val("bodyFat"), muscle: val("muscle"),
+        fatMass: val("fatMass"), visceral: val("visceral"), bmr: val("bmr"),
+        bodyWater: val("bodyWater"), waist: val("waist"), measureDate: val("measureDate"),
+        imageCount: STORE.body.length,
+        protein: val("protein"), mineral: val("mineral"), ecw: val("ecw"), bodyAge: val("bodyAge")
+      },
+      nutrition: {
+        nutriSigns: checked("nutriSigns"),
+        nutriNote: val("nutriNote"),
+        checkupTime: one("checkupTime"),
+        checkupResult: one("checkupResult"),
+        labs: { hb: one("labHb"), ferritin: one("labFerritin"), vitD: one("labVitD"),
+                 b12: one("labB12"), folate: one("labFolate"), calcium: one("labCalcium"),
+                 tsh: one("labTsh"), glucose: one("labGlucose"), lipid: one("labLipid") },
+        labOther: val("labOther"),
+        supplements: checked("supplements"),
+        labImageCount: STORE.lab.length
+      },
+      cycle: {
+        regular: one("cycleRegular"), lengthDays: val("cycleLength"),
+        periodDays: val("periodDays"), lastPeriod: val("lastPeriod"),
+        flow: one("flow"), pain: one("pain"), pms: checked("pms"),
+        stage: one("stage"), hormones: one("hormones")
+      },
+      lifestyle: {
+        sleepTime: val("sleepTime"), wakeTime: val("wakeTime"),
+        sleepOnset: one("sleepOnset"), nightWake: one("nightWake"),
+        morningFeel: one("morningFeel"), energyDip: one("energyDip"),
+        signals: checked("signals"), bodyNote: val("bodyNote"),
+        stress: val("stress"), workload: one("workload"), sitHours: one("sitHours"),
+        trainDays: one("trainDays"), trainType: checked("trainType"), trainMin: val("trainMin"),
+        water: val("water"), coffee: val("coffee"), sugary: one("sugary"),
+        alcohol: one("alcohol"), smoke: one("smoke")
+      },
+      diet: {
+        eatingStyle: one("eatingStyle"), outFreq: one("outFreq"), mealPattern: one("mealPattern"),
+        avoid: val("avoid"), allergy: val("allergy"), dislike: checked("dislike"),
+        dietType: one("dietType"), binge: one("binge"),
+        nightSnack: one("nightSnack"), budget: one("budget")
+      },
+      redline: {
+        conditions: checked("conditions"), medication: one("medication"),
+        medText: val("medText"), surgery: one("surgery"), surgeryText: val("surgeryText"),
+        doctorDiet: one("doctorDiet"), doctorDietText: val("doctorDietText"),
+        pregnant: one("pregnant")
+      },
+      contact: { contact: val("contact"), extraNote: val("extraNote") }
+    };
+    var h = parseFloat(d.basic.height), w = parseFloat(d.basic.weight);
+    d.derived = {
+      bmi: (h > 0 && w > 0) ? Math.round(w / Math.pow(h / 100, 2) * 10) / 10 : null,
+      sleepHours: sleepHours()
+    };
+    return d;
+  }
+
+  function sleepHours() {
+    var s = val("sleepTime"), w = val("wakeTime");
+    if (!s || !w) return null;
+    var a = s.split(":"), b = w.split(":");
+    var m = (+b[0] * 60 + +b[1]) - (+a[0] * 60 + +a[1]);
+    if (m <= 0) m += 1440;
+    return Math.round(m / 6) / 10;
+  }
+
+  /* ---------- 校验 ---------- */
+  function markField(name, bad, msg) {
+    var f = document.querySelector('[data-field="' + name + '"]');
+    if (!f) return;
+    f.classList.toggle("invalid", !!bad);
+    var err = f.querySelector(".err");
+    if (!err) { err = document.createElement("p"); err.className = "err"; f.appendChild(err); }
+    err.textContent = msg || "";
+    err.classList.toggle("on", !!bad);
+  }
+
+  function validate(n) {
+    var ok = true;
+    if (n === 0) {
+      var bad = val("nickname") === "";
+      markField("nickname", bad, "请填写一个称呼");
+      if (bad) ok = false;
+    }
+    if (n === 1) {
+      [["age","请填写年龄"],["height","请填写身高"],["weight","请填写体重"]].forEach(function (p) {
+        var b = val(p[0]) === "";
+        markField(p[0], b, p[1]);
+        if (b) ok = false;
+      });
+      if (one("activity") === "") { markField("activity", true, "请选择一项活动量"); ok = false; }
+      if (one("goal") === "") { markField("goal", true, "请选择主要目标"); ok = false; }
+    }
+    if (n === 5) {
+      [["avoid","这一项需要填写，没有请写「无」"],["allergy","这一项需要填写，没有请写「无」"]].forEach(function (p) {
+        var b = val(p[0]) === "";
+        markField(p[0], b, p[1]);
+        if (b) ok = false;
+      });
+    }
+    if (n === 7) {
+      var b2 = val("contact") === "";
+      markField("contact", b2, "请填写微信号，方案才能发送给你");
+      if (b2) ok = false;
+    }
+    if (!ok) {
+      var first = document.querySelector(".invalid");
+      if (first) first.scrollIntoView({ block: "center", behavior: "smooth" });
+    }
+    return ok;
+  }
+
+  /* ---------- 联动 ---------- */
+  var TOGGLES = [["goal","goalOtherWrap","其他"],["medication","medWrap","服药中"],["surgery","surgWrap","做过"],["doctorDiet","docWrap","有"]];
+  function syncToggles() {
+    TOGGLES.forEach(function (g) {
+      var w = $(g[1]);
+      if (w) w.classList.toggle("on", one(g[0]) === g[2]);
+    });
+  }
+  function bindToggle(radio, wrap, onValue) {
+    [].slice.call(document.querySelectorAll('input[name="' + radio + '"]')).forEach(function (el) {
+      el.addEventListener("change", function () {
+        syncToggles();
+        if (one(radio) !== onValue) {
+          [].slice.call($(wrap).querySelectorAll("input")).forEach(function (i) { i.value = ""; });
+        }
+      });
+    });
+  }
+  bindToggle("goal", "goalOtherWrap", "其他");
+  bindToggle("medication", "medWrap", "服药中");
+  bindToggle("surgery", "surgWrap", "做过");
+  bindToggle("doctorDiet", "docWrap", "有");
+
+  function calcBmi() {
+    var h = parseFloat(val("height")), w = parseFloat(val("weight"));
+    var out = $("bmiOut");
+    if (!out) return;
+    if (!(h > 0 && w > 0)) { out.textContent = ""; return; }
+    var b = w / Math.pow(h / 100, 2);
+    var label, cls, note;
+    if (b < 18.5) { label = "偏低"; cls = "low"; note = "中国成人标准 18.5–23.9"; }
+    else if (b < 24) { label = "正常"; cls = "ok"; note = "中国成人标准 18.5–23.9"; }
+    else if (b < 28) { label = "偏高"; cls = "high"; note = "24–27.9 为超重，≥28 为肥胖"; }
+    else { label = "偏高较多"; cls = "high"; note = "≥28 属肥胖范围，建议就医评估"; }
+    out.innerHTML = "BMI <b>" + b.toFixed(1) + "</b>" +
+      '<span class="bst bst-' + cls + '">' + label + "</span>" +
+      '<span class="bnote">' + note + "</span>";
+  }
+  ["height", "weight"].forEach(function (id) {
+    var e = $(id); if (e) e.addEventListener("input", calcBmi);
+  });
+
+  function calcSleep() {
+    var out = $("sleepOut");
+    if (!out) return;
+    var s = val("sleepTime"), w = val("wakeTime");
+    if (!s || !w) { out.textContent = ""; return; }
+    var a = s.split(":"), b = w.split(":");
+    var m = (+b[0] * 60 + +b[1]) - (+a[0] * 60 + +a[1]);
+    if (m <= 0) m += 1440;
+    var hh = Math.floor(m / 60), mm = m % 60;
+    out.innerHTML = "睡眠时长约 <b>" + hh + " 小时" + (mm ? " " + mm + " 分" : "") + "</b>";
+  }
+  ["sleepTime", "wakeTime"].forEach(function (id) {
+    var e = $(id); if (e) e.addEventListener("change", calcSleep);
+  });
+
+  /* ---------- 图片上传 ---------- */
+  var STORE = { lab: [], body: [] };
+
+  function compress(file) {
+    return new Promise(function (resolve) {
+      var img = new Image();
+      var url = URL.createObjectURL(file);
+      img.onload = function () {
+        var max = 1100, sc = Math.min(1, max / Math.max(img.width, img.height));
+        var c = document.createElement("canvas");
+        c.width = Math.round(img.width * sc); c.height = Math.round(img.height * sc);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        resolve(c.toDataURL("image/jpeg", 0.72));
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(null); };
+      img.src = url;
+    });
+  }
+
+  function renderThumbs(key) {
+    var box = $(key === "lab" ? "thumbs" : "bodyThumbs");
+    if (!box) return;
+    var arr = STORE[key];
+    box.innerHTML = "";
+    arr.forEach(function (src, i) {
+      var d = document.createElement("div");
+      d.className = "thumb";
+      d.innerHTML = '<img alt=""><button class="x" type="button" aria-label="删除">×</button>';
+      d.querySelector("img").src = src;
+      d.querySelector(".x").addEventListener("click", function () {
+        arr.splice(i, 1);
+        renderThumbs(key);
+        scheduleSave();
+      });
+      box.appendChild(d);
+    });
+  }
+
+  function bindUploader(fileId, key, max) {
+    var el = $(fileId);
+    if (!el) return;
+    el.addEventListener("change", function () {
+      var files = [].slice.call(el.files || []);
+      var room = max - STORE[key].length;
+      files.slice(0, Math.max(0, room)).forEach(function (f) {
+        compress(f).then(function (src) {
+          if (src) { STORE[key].push(src); renderThumbs(key); }
+        });
+      });
+      el.value = "";
+    });
+  }
+  bindUploader("labFile", "lab", 3);
+  bindUploader("bodyFile", "body", 3);
+
+  /* ---------- 结果页 ---------- */
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function redlineHits(d) {
+    var hits = [];
+    var c = d.redline.conditions.filter(function (x) { return x !== "均无"; });
+    if (c.length) hits.push("疾病：" + c.join("、"));
+    if (d.redline.medication === "服药中") hits.push("正在服药");
+    if (d.redline.pregnant && d.redline.pregnant !== "没有") hits.push(d.redline.pregnant);
+    if (d.cycle.stage === "孕期" || d.cycle.stage === "哺乳期") hits.push("生理阶段为" + d.cycle.stage);
+    if (d.redline.surgery === "做过") hits.push("有手术史");
+    if (d.redline.doctorDiet === "有") hits.push("医生有饮食限制");
+    return hits;
+  }
+
+  function renderResult(d) {
+    var rows = [];
+    function add(k, val) {
+      if (val === null || val === undefined || val === "") return;
+      rows.push([k, String(val)]);
+    }
+    add("称呼", d.basic.nickname);
+    add("年龄 / 身高 / 体重", [d.basic.age, d.basic.height, d.basic.weight].filter(Boolean).join(" / "));
+    add("BMI", d.derived.bmi);
+    add("活动量", d.basic.activity);
+    add("目标", d.basic.goal + (d.basic.goalOther ? "（" + d.basic.goalOther + "）" : ""));
+    add("体脂率", d.body.bodyFat && d.body.bodyFat + "%");
+    add("体成分报告", d.body.imageCount ? d.body.imageCount + " 张" : "");
+    add("骨骼肌量", d.body.muscle && d.body.muscle + " kg");
+    add("腰围", d.body.waist && d.body.waist + " cm");
+    add("营养信号", d.nutrition.nutriSigns.join("、"));
+    add("营养补充", d.nutrition.nutriNote);
+    add("补充剂", d.nutrition.supplements.join("、"));
+    add("最近体检", [d.nutrition.checkupTime, d.nutrition.checkupResult].filter(Boolean).join(" · "));
+    add("化验异常", labAbnormal(d).join("、"));
+    add("其他异常", d.nutrition.labOther);
+    add("化验单", d.nutrition.labImageCount ? d.nutrition.labImageCount + " 张" : "");
+    add("周期", d.cycle.regular + (d.cycle.lengthDays ? "（" + d.cycle.lengthDays + " 天）" : ""));
+    add("身体阶段", d.cycle.stage);
+    add("睡眠", d.lifestyle.sleepTime && d.lifestyle.wakeTime
+        ? d.lifestyle.sleepTime + " – " + d.lifestyle.wakeTime : "");
+    add("身体信号", d.lifestyle.signals.join("、"));
+    add("运动", d.lifestyle.trainDays);
+    add("忌口", d.diet.avoid);
+    add("过敏", d.diet.allergy);
+
+    var html = rows.map(function (r) {
+      return '<div class="row"><span class="k">' + esc(r[0]) + '</span><span class="v">' + esc(r[1]) + "</span></div>";
+    }).join("");
+
+    var hits = redlineHits(d);
+    if (hits.length) {
+      html += '<div class="row" style="display:block"><span class="k">需要先确认</span>' +
+        '<div style="margin-top:8px" class="warn"><b>' + esc(hits.join("；")) +
+        '</b><br>这几项会在方案开始前与你确认一次；部分情况需要医生参与。</div></div>';
+    }
+    $("readout").innerHTML = html;
+  }
+
+  function plainText(d) {
+    var L = [];
+    function a(k, v) {
+      if (v === null || v === undefined || v === "" || (Array.isArray(v) && !v.length)) return;
+      L.push(k + "：" + (Array.isArray(v) ? v.join("、") : v));
+    }
+    L.push("【" + d.schemaVersion + "】" + d.submittedAt);
+    a("称呼", d.basic.nickname); a("年龄", d.basic.age); a("身高", d.basic.height);
+    a("体重", d.basic.weight); a("BMI", d.derived.bmi);
+    a("活动量", d.basic.activity); a("目标", d.basic.goal); a("目标补充", d.basic.goalOther);
+    a("数据来源", d.body.device); a("体成分报告", d.body.imageCount ? d.body.imageCount + " 张（见 JSON）" : "");
+    a("体脂率", d.body.bodyFat); a("骨骼肌量", d.body.muscle);
+    a("体脂肪量", d.body.fatMass); a("内脏脂肪", d.body.visceral); a("基础代谢", d.body.bmr);
+    a("身体水分", d.body.bodyWater); a("腰围", d.body.waist); a("测量日期", d.body.measureDate);
+    a("营养信号", d.nutrition.nutriSigns); a("营养补充", d.nutrition.nutriNote);
+    a("补充剂", d.nutrition.supplements);
+    a("最近体检", [d.nutrition.checkupTime, d.nutrition.checkupResult].filter(Boolean).join(" · "));
+    Object.keys(LAB_LABELS).forEach(function (k) {
+      var v2 = d.nutrition.labs[k];
+      if (v2 && v2 !== "不清楚") a(LAB_LABELS[k], v2);
+    });
+    a("其他异常", d.nutrition.labOther);
+    a("化验单", d.nutrition.labImageCount ? d.nutrition.labImageCount + " 张（见 JSON）" : "");
+    a("周期规律", d.cycle.regular); a("周期长度", d.cycle.lengthDays);
+    a("经期天数", d.cycle.periodDays); a("上次经期", d.cycle.lastPeriod);
+    a("经量", d.cycle.flow); a("痛经", d.cycle.pain); a("经前不适", d.cycle.pms);
+    a("身体阶段", d.cycle.stage); a("激素用药", d.cycle.hormones);
+    a("睡眠", (d.lifestyle.sleepTime || "") + " – " + (d.lifestyle.wakeTime || ""));
+    a("睡眠时长", d.derived.sleepHours);
+    a("入睡", d.lifestyle.sleepOnset); a("夜醒", d.lifestyle.nightWake);
+    a("晨起", d.lifestyle.morningFeel); a("精力低谷", d.lifestyle.energyDip);
+    a("身体信号", d.lifestyle.signals); a("身体备注", d.lifestyle.bodyNote);
+    a("压力", d.lifestyle.stress); a("工作节奏", d.lifestyle.workload);
+    a("久坐", d.lifestyle.sitHours); a("运动次数", d.lifestyle.trainDays);
+    a("运动类型", d.lifestyle.trainType); a("运动时长", d.lifestyle.trainMin);
+    a("饮水", d.lifestyle.water); a("咖啡茶", d.lifestyle.coffee);
+    a("含糖饮料", d.lifestyle.sugary); a("饮酒", d.lifestyle.alcohol); a("吸烟", d.lifestyle.smoke);
+    a("用餐场景", d.diet.eatingStyle); a("外食频率", d.diet.outFreq);
+    a("三餐规律", d.diet.mealPattern); a("忌口", d.diet.avoid); a("过敏", d.diet.allergy);
+    a("不爱吃", d.diet.dislike); a("饮食方式", d.diet.dietType); a("暴食", d.diet.binge);
+    a("夜宵", d.diet.nightSnack); a("餐费", d.diet.budget);
+    a("疾病", d.redline.conditions);
+    a("用药", d.redline.medication === "服药中" ? d.redline.medText : d.redline.medication);
+    a("手术", d.redline.surgery === "做过" ? d.redline.surgeryText : d.redline.surgery);
+    a("医生饮食限制", d.redline.doctorDiet === "有" ? d.redline.doctorDietText : d.redline.doctorDiet);
+    a("怀孕哺乳", d.redline.pregnant);
+    a("微信号", d.contact.contact); a("备注", d.contact.extraNote);
+    return L.join("\n");
+  }
+
+  /* ---------- 草稿 ---------- */
+  var KEY = "intake_female_v1";
+  function flatState() {
+    var o = {};
+    [].slice.call(document.querySelectorAll("[name]")).forEach(function (el) {
+      var n = el.name;
+      if (el.type === "checkbox") { o[n] = o[n] || []; if (el.checked) o[n].push(el.value); }
+      else if (el.type === "radio") { if (el.checked) o[n] = el.value; }
+      else if (el.type !== "file") { o[n] = el.value; }
+    });
+    return o;
+  }
+  function saveDraft() {
+    try { localStorage.setItem(KEY, JSON.stringify(flatState())); } catch (e) {}
+  }
+  function restoreDraft() {
+    var raw = null;
+    try { raw = localStorage.getItem(KEY); } catch (e) {}
+    if (!raw) return;
+    var o;
+    try { o = JSON.parse(raw); } catch (e) { return; }
+    Object.keys(o).forEach(function (n) {
+      var els = [].slice.call(document.querySelectorAll('[name="' + n + '"]'));
+      els.forEach(function (el) {
+        if (el.type === "checkbox") el.checked = (o[n] || []).indexOf(el.value) >= 0;
+        else if (el.type === "radio") el.checked = (o[n] === el.value);
+        else if (el.type !== "file") el.value = o[n] || "";
+      });
+    });
+    syncToggles();
+    calcBmi();
+    calcSleep();
+  }
+  var t = null;
+  function scheduleSave() { clearTimeout(t); t = setTimeout(saveDraft, 600); }
+
+  /* ---------- 事件 ---------- */
+  $("nextBtn").addEventListener("click", function () {
+    if (cur === 8) return;
+    if (!validate(cur)) return;
+    if (cur === 7) { submit(); return; }
+    show(cur + 1);
+  });
+
+  $("prevBtn").addEventListener("click", function () { if (cur > 0) show(cur - 1); });
+
+  function submit() {
+    lastData = collect();
+    renderResult(lastData);
+    var ro = $("rawOut");
+    if (ro) ro.value = plainText(lastData);
+    show(8);
+    try { localStorage.removeItem(KEY); } catch (e) {}
+  }
+
+  function openManual() {
+    var ro = $("rawOut");
+    var box = ro ? ro.closest("details") : null;
+    if (box) box.open = true;
+    $("copyState").textContent = "自动复制没成功，请用下面的方式手动复制";
+    if (ro) { ro.focus(); ro.select(); ro.setSelectionRange(0, ro.value.length); }
+  }
+
+  $("copyBtn").addEventListener("click", function () {
+    if (!lastData) return;
+    var text = plainText(lastData);
+    var ro = $("rawOut");
+    if (ro) ro.value = text;
+    var ok = function () { $("copyState").textContent = "已复制，回微信粘贴发送就行 ✓"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, function () {
+        if (fb(text)) ok(); else openManual();
+      });
+    } else {
+      if (fb(text)) ok(); else openManual();
+    }
+  });
+
+  function fb(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch (e) {}
+    var done = false;
+    try { done = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    return !!done;
+  }
+
+  $("downloadBtn").addEventListener("click", function () {
+    if (!lastData) return;
+    var payload = JSON.parse(JSON.stringify(lastData));
+    payload.nutrition.labImages = STORE.lab;
+    payload.body.images = STORE.body;
+    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "intake_" + (lastData.basic.nickname || "client") + "_" + Date.now() + ".json";
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 200);
+  });
+
+  var stress = $("stress");
+  if (stress) stress.addEventListener("input", function () { scheduleSave(); });
+
+  function syncChecked() {
+    [].slice.call(document.querySelectorAll("label.opt")).forEach(function (l) {
+      var i = l.querySelector("input");
+      l.classList.toggle("is-on", !!(i && i.checked));
+    });
+  }
+
+  document.addEventListener("change", function (e) {
+    var f = e.target && e.target.closest ? e.target.closest(".fld") : null;
+    if (f) { f.classList.remove("invalid"); var er = f.querySelector(".err"); if (er) er.classList.remove("on"); }
+    syncChecked();
+    scheduleSave();
+  });
+  document.addEventListener("input", scheduleSave);
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && e.target && e.target.tagName === "INPUT" && e.target.type !== "file") {
+      e.preventDefault();
+      $("nextBtn").click();
+    }
+  });
+
+  /* ---------- 首页称呼联动 ---------- */
+  function updateClosing() {
+    var n = $("nickname");
+    var c = $("wClosing");
+    if (!n || !c) return;
+    var v = n.value.trim();
+    c.textContent = v ? (v + "，准备好就开始吧。") : "准备好之后，点下面的按钮开始。";
+  }
+  var nickEl = $("nickname");
+  if (nickEl) nickEl.addEventListener("input", updateClosing);
+
+  restoreDraft();
+  syncChecked();
+  updateClosing();
+  show(0);
+  calcBmi();
+})();
+</script>
+</body>
+</html>
